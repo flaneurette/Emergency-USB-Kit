@@ -85,7 +85,7 @@ As administrator, right click:
 - Upon software installation: The software guesses installed software names for winget. The install software program is therefore interactive, and lists possible package candidates, and then asks the user to select an option for each package to install, as winget hosts many versions i.e. different packages! Installation of software with winget is quick, faster than manually downloading and installing. So we recommend using it!
 - There is also a `Migrate/Install/Checksums.bat` file, which can be used to verify newly installed/downloaded software. It scans the `/Downloads/` folder and generates checksums if desired.
 - If you haven't hardened your Windows Firewall yet, you can do so with this extra powershell script (highly recommended):
-<a href="https://github.com/activelore/Harden-Windows-OS-Firewall">https://github.com/activelore/Harden-Windows-OS-Firewall</a>
+<a href="https://github.com/flaneurette/Harden-Windows-OS-Firewall">https://github.com/flaneurette/Harden-Windows-OS-Firewall</a>
 
 ## Features
 
